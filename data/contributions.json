@@ -1,17 +1,17 @@
 {
   "username": "Maulik557-png",
-  "generated_at": "2026-12-05T11:23:04Z",
+  "generated_at": "2026-12-06T11:14:33Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 783,
-  "active_days": 265,
+  "total_contributions": 778,
+  "active_days": 262,
   "avg_per_active_day": 3.0,
   "current_streak": {
-    "length": 34,
+    "length": 35,
     "start": "2026-11-02",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "longest_streak": {
     "length": 52,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 3
-    },
-    {
       "month": "2025-12",
-      "total": 56
+      "total": 51
     },
     {
       "month": "2026-01",
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 8
+      "total": 11
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 3
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 3
-    },
     {
       "date": "2025-12-07",
       "count": 1
@@ -1563,7 +1531,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2
     }
   ]
 }
